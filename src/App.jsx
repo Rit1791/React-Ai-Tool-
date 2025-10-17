@@ -40,7 +40,7 @@ function App() {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "X-goog-api-key": "AIzaSyA8s1XUCv62KraMgDR-mYgIC35GP27aOMc",
+        "X-goog-api-key": "Enter your Api",
       },
       body: JSON.stringify({
         contents: [
